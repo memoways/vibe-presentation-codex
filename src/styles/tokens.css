@@ -1,0 +1,35 @@
+/* Hallmark · application de projection · direction AVA du PRD v2 · surface: absolute · pellicule 16 mm · v2.0.0 */
+/* Une composition par écran, une seule couleur d’accent sémantique. */
+/* Hallmark · waive 7b · projection en letterbox et QR · Le noir de projection et le blanc des QR répondent au PRD. */
+:root {
+  --color-letterbox: #000;
+  --color-bg: #08090c;
+  --color-surface: #0c0e11;
+  --color-raised: #14161a;
+  --color-rule: #303238;
+  --color-ink: #f7f7f7;
+  --color-secondary: #d2d3d7;
+  --color-muted: #9a9ca3;
+  --color-accent: #ca3b33;
+  --color-accent-readable: #e15148;
+  --color-accent-hover: #ac322b;
+  --color-accent-active: #8f2a24;
+  --color-panel: rgb(8 9 12 / 96%);
+  --color-veil: rgb(8 9 12 / 62%);
+  --color-film: #2b251f;
+  --color-film-image: #655c52;
+  --color-film-hole: #09090a;
+  --color-tape: #cccbcf;
+  --color-track-soft: #474952;
+  --color-track-mid: #696c74;
+  --color-track-bright: #a6a8b0;
+  --color-qr: #fff;
+  --font-title: 'Newsreader Variable', Georgia, serif;
+  --font-prose: 'Source Sans 3 Variable', system-ui, sans-serif;
+  --time-enter: 360ms;
+  --time-act: 590ms;
+  --time-cut: 200ms;
+  --time-hesitate: 3s;
+  --time-breathe: 8s;
+  --gutter: 8cqw;
+}

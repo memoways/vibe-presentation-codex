@@ -1,0 +1,7 @@
+.git
+node_modules
+dist
+dist-offline
+test-results
+playwright-report
+.hallmark/
