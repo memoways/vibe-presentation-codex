@@ -1,0 +1,41 @@
+{
+  "name": "vibe-presentation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "check": "node --import tsx scripts/check.ts && tsc --noEmit",
+    "check:release": "node --import tsx scripts/check.ts --release && tsc --noEmit",
+    "build": "vite build && node scripts/cache.mjs",
+    "build:offline": "vite build --mode offline && node scripts/inline.mjs",
+    "preview": "vite preview",
+    "test": "playwright test",
+    "export:pdf": "node scripts/export-pdf.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/newsreader": "^5.2.0",
+    "@fontsource-variable/source-sans-3": "^5.2.0",
+    "jsqr": "^1.4.0",
+    "pngjs": "^7.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-markdown": "^10.1.0",
+    "yaml": "^2.8.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^24.0.0",
+    "@types/pngjs": "^6.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.0",
+    "vite": "^7.2.0"
+  }
+}

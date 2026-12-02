@@ -1,0 +1,72 @@
+{
+  "title": "Qui décide ?",
+  "subtitle": "Des atomes aux bits, des boutons à la conversation.",
+  "author": "Ulrich Fischer",
+  "organization": "Memoways",
+  "event": "ProtoDays 2026",
+  "language": "fr",
+  "order": [
+    "01-qui-decide",
+    "02-rituel-de-la-coupe",
+    "03-atomes-bits",
+    "04-boutons-conversation",
+    "05-narration-emergente",
+    "06-appareil-de-production",
+    "07-maitrise-contexte",
+    "08-expliciter-implicite",
+    "09-cycle",
+    "10-pourquoi",
+    "11-ou-est-la-valeur",
+    "12-chaines-de-valeur"
+  ],
+  "acts": [
+    {
+      "id": "acte-1",
+      "title": "Des atomes aux bits",
+      "transition": "cut"
+    },
+    {
+      "id": "acte-2",
+      "title": "Fabriquer son outil",
+      "transition": "fade"
+    },
+    {
+      "id": "acte-3",
+      "title": "La maîtrise est dans le contexte",
+      "transition": "fade"
+    },
+    {
+      "id": "acte-4",
+      "title": "Où est la valeur ?",
+      "transition": "fade"
+    }
+  ],
+  "qr": [
+    {
+      "label": "Accéder à AVA en primeur",
+      "image": null
+    },
+    {
+      "label": "Memoways",
+      "image": null
+    }
+  ],
+  "openGraph": {
+    "title": "Qui décide ? — ProtoDays 2026",
+    "description": "Des atomes aux bits, des boutons à la conversation. Une présentation d’Ulrich Fischer aux ProtoDays 2026.",
+    "image": "social.png",
+    "site": "https://vibe-presentation.memoways.com"
+  },
+  "interface": {
+    "contextHint": "Appuyez sur I ou cliquez sur i pour lire le contexte de chaque slide.",
+    "rotateHint": "Tournez votre écran pour agrandir la présentation.",
+    "contextTitle": "En savoir plus",
+    "contextClose": "Fermer le contexte",
+    "previous": "Reculer",
+    "next": "Avancer",
+    "fullscreen": "Plein écran",
+    "exitFullscreen": "Quitter le plein écran",
+    "noScript": "Activez JavaScript pour ouvrir la présentation interactive.",
+    "pendingQr": "QR code à venir"
+  }
+}
